@@ -9,7 +9,12 @@
     "preview": "vite preview",
     "scan-videos": "node scripts/generateVideoConfig.js",
     "assign-videos": "node scripts/assignVideosToHighlights.js && node scripts/assignVideosToPastGames.js",
-    "refresh-videos": "npm run scan-videos && npm run assign-videos"
+    "refresh-videos": "npm run scan-videos && npm run assign-videos",
+    "iteration": "node scripts/iteration.js iteration",
+    "test-build": "node scripts/iteration.js test-build",
+    "session": "node scripts/iteration.js session",
+    "snap": "node scripts/iteration.js snap",
+    "session:end": "node scripts/iteration.js session:end"
   },
   "repository": {
     "type": "git",

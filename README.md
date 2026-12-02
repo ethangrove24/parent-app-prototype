@@ -6,6 +6,10 @@ A navigation component project built with React and the shared Uniform design sy
 
 This project uses the [shared-uniform-styles](https://github.com/adam-porter/shared-uniform-styles) package for consistent design tokens and styling.
 
+## Iterations and user testing
+
+Every design iteration, test build, and interview (including live edits made on the call) is logged in [`ITERATIONS.md`](./ITERATIONS.md). During an interview, run `npm run session -- "name"`, then `npm run snap -- "what changed"` after each live edit.
+
 ## Getting Started
 
 1. Install dependencies:
